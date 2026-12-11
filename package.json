@@ -1,11 +1,12 @@
 {
   "name": "iceback-v1-bot",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "scripts": {
     "start": "node index.js",
-    "check": "node --check index.js && node --check commands.js"
+    "check": "node --check index.js && node --check commands.js",
+    "test": "node --test"
   },
   "engines": {
     "node": ">=20"
