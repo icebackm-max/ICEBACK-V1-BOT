@@ -1,0 +1,18 @@
+services:
+  - type: worker
+    name: iceback-v1-bot
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    disk:
+      name: iceback-v1-auth
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: AUTH_DIR
+        value: /var/data/auth
+      - key: PREFIX
+        value: "!"
